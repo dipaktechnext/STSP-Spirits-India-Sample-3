@@ -1,0 +1,6 @@
+{
+  "name": "STSP Spirits India - Luxury Spirits E-Commerce",
+  "description": "Sophisticated Indian luxury spirits e-commerce platform offering Single Malts, Craft Gins, Botanical Vodkas, and Heritage Rums with state compliance and sensory exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
